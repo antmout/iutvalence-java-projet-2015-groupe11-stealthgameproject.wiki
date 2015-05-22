@@ -1,1 +1,1 @@
-Copiright Stealth Game Project 2015
+Copyright Stealth Game Project 2015
