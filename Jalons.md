@@ -93,35 +93,30 @@ Le joueur quitte l’éditeur ou il ferme l’application.
 ![Séquence Menu Principal](https://github.com/antmout/iutvalence-java-projet-2015-groupe11-stealthgameproject/blob/master/Compte-rendu%20final/Jalon1/S%C3%A9quence%20J1%20Menu%20principal.png)
 
 <br>
-Jalon 2: Stealth Game Project (groupe 11)
-Document d’analyse et conception complet
+## Jalon 2: Stealth Game Project (groupe 11)Document d’analyse et conception complet
+<br>
 Introduction :
+
 Nous vous présentons l’analyse et la conception complète de Stealth Game Project : diagramme de cas, diagramme de séquence, diagramme de classe.
 
-Diagramme de cas :
- 
-Diagramme de séquence :
- 
- 
- 
-Diagramme de Classe :
- 
- 
-Diagramme de collaboration :
+# Diagramme de cas 
 
-Menu Principal :
- 
-Création de terrain :
- 
-Jouer : 
- 
- 
-Rapport de développement
+![Cas](https://github.com/antmout/iutvalence-java-projet-2015-groupe11-stealthgameproject/blob/master/Compte-rendu%20final/Jalon2/Cas%20J2.png)
 
-Cohésion du groupe par rapport à la répartition du travail, autant sur la partie conception du projet que sur la partie développement du code. 
-Globalement les objectifs prévus ont été respectés :
-•	voici une liste des objectifs secondaires que nous nous étions fixés, et qui ont été réalisés : - 
-•	voici une liste des objectifs secondaires non réalisés au moment de la présentation du projet : - Différents objets permettant au joueur de terminer un niveau de multiple façon
-        - Ajout de différents étages permettant au jeu d’être plus complet, avec une expérience de jeu plus complète pour le joueur
-        - Implémentation d’un chronomètre permettant au joueur de se tester.
-        - Mise en place d’un classement établi autour du temps mis pour réaliser un niveau
+# Diagramme de classe :
+ 
+ ![Diagramme de classe](https://github.com/antmout/iutvalence-java-projet-2015-groupe11-stealthgameproject/blob/master/Compte-rendu%20final/Jalon2/Diagramme%20classe.png)
+
+# Diagramme de collaboration :
+
+## Menu Principal :
+
+![Collabo menu](https://github.com/antmout/iutvalence-java-projet-2015-groupe11-stealthgameproject/blob/master/Compte-rendu%20final/Jalon2/Collabo%20menu%20principal.png)
+
+## Création de terrain :
+
+![Collabo éditeur](https://github.com/antmout/iutvalence-java-projet-2015-groupe11-stealthgameproject/blob/master/Compte-rendu%20final/Jalon2/Collabo%20editeur.png)
+
+## Jouer : 
+
+![Collabo jouer](https://github.com/antmout/iutvalence-java-projet-2015-groupe11-stealthgameproject/blob/master/Compte-rendu%20final/Jalon2/Collabo%20menu%20jouer.png)
